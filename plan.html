@@ -24,6 +24,12 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
 .plan-cols h3{margin-top:0}
 .plan-cols ul{margin:0;padding-left:18px;color:#334155}
 .plan-cols li{margin-bottom:7px}
+.price-gate{background:#fff;border:2px solid #bae6fd;border-radius:14px;padding:24px;box-shadow:0 6px 24px rgba(2,132,199,.08);max-width:640px}
+.price-gate h2{margin:0 0 8px;color:var(--navy);font-size:clamp(24px,3.6vw,32px)}
+.price-gate p{color:var(--muted);margin:0 0 14px}
+.gate-input{width:100%;padding:12px 14px;border:2px solid #e2e8f0;border-radius:10px;font-size:1rem;box-sizing:border-box;font-family:inherit;margin-bottom:10px}
+.gate-input:focus{outline:none;border-color:#0ea5e9}
+.gated{display:none}
 .plan-note{background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:14px 18px;margin-top:22px;color:#0c4a6e;font-size:.95rem}
 .addon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:16px}
 .addon-card{display:block;border:2px solid #e2e8f0;border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff;transition:border-color .15s,box-shadow .15s}
@@ -95,7 +101,32 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
   </div>
 </section>
 
-<section class="section alt">
+<section class="section alt" id="priceGate">
+  <div class="wrap">
+    <div class="price-gate">
+      <h2>See Your Plan Pricing</h2>
+      <p>Plan pricing is shown to homeowners, not posted in public. Tell us where the home is and how big it is, and your pricing opens right here on this page. Your information goes only to Kinney Cleaning Services. No spam and no sharing, ever.</p>
+      <form id="gateForm">
+        <input class="gate-input" type="text" name="name" placeholder="Full name" required>
+        <input class="gate-input" type="tel" name="phone" placeholder="Phone number" required>
+        <input class="gate-input" type="email" name="email" placeholder="Email address" required>
+        <input class="gate-input" type="text" name="address" placeholder="Service address" required>
+        <select class="gate-input" name="home_size" required>
+          <option value="">Home size</option>
+          <option>Up to 1,500 sq ft</option>
+          <option>1,501 to 2,500 sq ft</option>
+          <option>2,501 to 3,500 sq ft</option>
+          <option>3,501 to 4,000 sq ft</option>
+          <option>Two story or over 4,000 sq ft</option>
+        </select>
+        <button class="btn btn-primary" type="submit" style="width:100%;">Show My Plan Pricing</button>
+      </form>
+      <p id="gateMsg" style="margin:12px 0 0;color:#0369a1;font-weight:600;"></p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt gated" id="pricingSection">
   <div class="wrap">
     <div class="section-head">
       <h2>Plan Pricing</h2>
@@ -188,7 +219,7 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
   </div>
 </section>
 
-<section class="section alt" id="addons">
+<section class="section alt gated" id="addons">
   <div class="wrap">
     <div class="section-head">
       <h2>Add On Services</h2>
@@ -324,5 +355,26 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var form = document.getElementById('gateForm');
+  if(!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('gateMsg');
+    msg.textContent = 'One moment, opening your pricing...';
+    var data = new FormData(form);
+    data.append('_subject', 'Plan Pricing Request from kinneycleaningservices.com');
+    fetch('https://formspree.io/f/xnpnylqz', { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+    .then(function(){ unlock(); })
+    .catch(function(){ unlock(); });
+    function unlock(){
+      document.getElementById('priceGate').style.display = 'none';
+      document.querySelectorAll('.gated').forEach(function(el){ el.style.display = 'block'; });
+      document.getElementById('pricingSection').scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+})();
+</script>
 </body>
 </html>
