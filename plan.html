@@ -143,11 +143,11 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
       <p>Priced by home size for one story homes. Two story homes and homes over 4,000 sq ft are quoted individually using the same math. Monthly prices shown are member prices: plan members are returning customers, so the 25 percent returning customer discount is already applied. The monthly fee is simply the year of services prepaid in monthly installments instead of one lump sum.</p>
     </div>
     <table class="plan-table">
-      <tr><th>Home Size</th><th>Start Clean</th><th>Plan Per Month</th><th>Plan Per Year</th></tr>
-      <tr><td>Up to 1,500 sq ft</td><td class="price">$549</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$60</s> $45</td><td>$540</td></tr>
-      <tr><td>1,501 to 2,500 sq ft</td><td class="price">$799</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$80</s> $60</td><td>$720</td></tr>
-      <tr><td>2,501 to 3,500 sq ft</td><td class="price">$949</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$100</s> $75</td><td>$900</td></tr>
-      <tr><td>3,501 to 4,000 sq ft</td><td class="price">$1,149</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$120</s> $90</td><td>$1,080</td></tr>
+      <tr><th>Home Size</th><th>Start Clean</th><th>Plan Per Month</th><th>Plan Per Year</th><th>Enroll</th></tr>
+      <tr><td>Up to 1,500 sq ft</td><td class="price">$549</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$60</s> $45</td><td>$540</td><td><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/cNi3cv9K47Tl5BK86s4sE02">Enroll</a></td></tr>
+      <tr><td>1,501 to 2,500 sq ft</td><td class="price">$799</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$80</s> $60</td><td>$720</td><td><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/dRmdR97BWc9B0hq86s4sE03">Enroll</a></td></tr>
+      <tr><td>2,501 to 3,500 sq ft</td><td class="price">$949</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$100</s> $75</td><td>$900</td><td><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/5kQ4gzg8s6Phe8g86s4sE04">Enroll</a></td></tr>
+      <tr><td>3,501 to 4,000 sq ft</td><td class="price">$1,149</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$120</s> $90</td><td>$1,080</td><td><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/cNi3cve0k3D51lu3Qc4sE05">Enroll</a></td></tr>
     </table>
     <div class="plan-note">Why are there two monthly prices? The crossed out price is the regular monthly price, what these services cost bought one at a time. Plan members are returning customers, so your 25 percent returning customer discount comes off automatically. The member price beside it is the only price you pay. The regular price is shown so you can see exactly what the plan saves you every month.</div>
     <div class="plan-note">Roof soft wash can be added to your Start Clean at the regular $549. Plan members also get the 25 percent returning customer discount on add on services, priority scheduling, and pricing locked for the full agreement year.</div>
@@ -239,10 +239,10 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
 
     <h3 style="margin-bottom:2px;">Your Home Size</h3>
     <div class="tier-pills" id="tierPills">
-      <button type="button" class="tier-pill" data-monthly="45" data-start="549">Up to 1,500 sq ft</button>
-      <button type="button" class="tier-pill active" data-monthly="60" data-start="799">1,501 to 2,500 sq ft</button>
-      <button type="button" class="tier-pill" data-monthly="75" data-start="949">2,501 to 3,500 sq ft</button>
-      <button type="button" class="tier-pill" data-monthly="90" data-start="1149">3,501 to 4,000 sq ft</button>
+      <button type="button" class="tier-pill" data-monthly="45" data-start="549" data-link="https://buy.stripe.com/cNi3cv9K47Tl5BK86s4sE02">Up to 1,500 sq ft</button>
+      <button type="button" class="tier-pill active" data-monthly="60" data-start="799" data-link="https://buy.stripe.com/dRmdR97BWc9B0hq86s4sE03">1,501 to 2,500 sq ft</button>
+      <button type="button" class="tier-pill" data-monthly="75" data-start="949" data-link="https://buy.stripe.com/5kQ4gzg8s6Phe8g86s4sE04">2,501 to 3,500 sq ft</button>
+      <button type="button" class="tier-pill" data-monthly="90" data-start="1149" data-link="https://buy.stripe.com/cNi3cve0k3D51lu3Qc4sE05">3,501 to 4,000 sq ft</button>
     </div>
 
     <div class="addon-grid" id="addonGrid">
@@ -290,9 +290,9 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
       <div class="ps-row"><span>Base plan</span><strong id="psBase">$60 a month</strong></div>
       <div id="psAddons"></div>
       <div class="ps-row total"><span>Your monthly payment</span><span id="psTotal">$60 a month</span></div>
-      <p style="color:#64748b;font-size:.9rem;margin:10px 0 0;">Add on prices shown already include the 25 percent returning customer discount. Each add on is one service during the plan year, paid in monthly installments, not a quarterly service. Add ons drop off at the end of the agreement year unless you renew them.</p>
+      <p style="color:#64748b;font-size:.9rem;margin:10px 0 0;">Add on prices shown already include the 25 percent returning customer discount. Each add on is one service during the plan year, paid in monthly installments, not a quarterly service. Add ons drop off at the end of the agreement year unless you renew them. Checkout enrolls your Start Clean and base monthly fee today. Any add ons you picked here are confirmed with you right after enrollment and folded into your monthly payment.</p>
       <div style="margin-top:16px;">
-        <a class="btn btn-primary" href="index.html#quote">Add These to My Plan</a>
+        <a class="btn btn-primary" id="enrollBtn" href="https://buy.stripe.com/dRmdR97BWc9B0hq86s4sE03">Enroll in the Easy Plan</a>
         <a class="btn btn-ghost" href="agreement.html">Read the Plan Agreement</a>
       </div>
     </div>
@@ -301,7 +301,7 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
 
 <script>
 (function(){
-  var base = 60, start = 799;
+  var base = 60, start = 799, link = 'https://buy.stripe.com/dRmdR97BWc9B0hq86s4sE03';
   var pills = document.querySelectorAll('.tier-pill');
   var checks = document.querySelectorAll('.addon-check');
   function money(n){ return '$' + n.toLocaleString('en-US'); }
@@ -320,6 +320,7 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
     document.getElementById('psBase').textContent = money(base) + ' a month';
     document.getElementById('psAddons').innerHTML = rows;
     document.getElementById('psTotal').textContent = money(base + addonsTotal) + ' a month';
+    document.getElementById('enrollBtn').href = link;
   }
   pills.forEach(function(p){
     p.addEventListener('click', function(){
@@ -327,6 +328,7 @@ table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
       p.classList.add('active');
       base = parseInt(p.dataset.monthly,10);
       start = parseInt(p.dataset.start,10);
+      link = p.dataset.link;
       render();
     });
   });
