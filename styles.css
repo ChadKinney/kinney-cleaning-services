@@ -53,6 +53,13 @@ a { color: var(--blue); }
 .header-cta { display: flex; gap: 10px; margin-left: auto; align-items: center; }
 .main-nav ~ .header-cta { margin-left: 0; }
 @media (min-width: 900px) { .main-nav { display: flex; } }
+.menu-btn { display: none; background: var(--navy); color: #fff; border: none; border-radius: 10px; width: 44px; height: 44px; font-size: 22px; line-height: 1; cursor: pointer; margin-left: auto; }
+@media (max-width: 899px) {
+  .menu-btn { display: block; }
+  .main-nav.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #fff; padding: 14px 22px 18px; gap: 14px; box-shadow: 0 14px 28px rgba(11,42,74,.16); z-index: 60; }
+  .main-nav.open a { font-size: 17px; padding: 4px 0; }
+}
+.site-header { position: relative; }
 
 /* ---------- buttons ---------- */
 .btn {
