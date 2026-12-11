@@ -1,10 +1,12 @@
 # Nextdoor Post Drafts — Kinney Cleaning Services
 
-Created Oct 5, 2026. NOT YET PUBLISHED. Publishing is blocked until the
-Nextdoor business page admin transfer completes (page is currently claimed
-by the suspended kinneycleaningservices@gmail.com account; working login
-josephchadwickkinney@gmail.com has no admin rights; transfer requested
-Sep 30, 2026).
+Created Oct 5, 2026. Access update Dec 9, 2026: the
+kinneycleaningservices@gmail.com account DOES hold business admin rights
+(sign in through Continue with Google). Grogu can now post as the business
+page directly. Draft 5 was published Dec 9, 2026 and verified live.
+Drafts 1 to 4 were handed to Chad earlier. Drafts 6 to 8 were queued
+Dec 10, 2026 in images/nextdoor-ads/2026-12-10/ for Dec 11, 14, and 16,
+pending Chad approval one at a time. Draft 9 is next.
 
 ## How to stay safe on Nextdoor (do not get banned)
 
@@ -36,13 +38,13 @@ Hosting family for the holidays? We do one time deep cleans for homes across Mob
 ### 5. Gutter warning
 Clogged gutters dump rainwater right onto your foundation. Most homes in Mobile we finish in under two hours. If yours are overflowing when it rains, it is time. kinneycleaningservices.com
 
-### 6. Window cleaning
+### 6. Window cleaning (QUEUED Dec 10, 2026 batch, planned Friday Dec 11, 2026)
 Clean windows change how your whole home feels, inside and out. We do both sides plus screens, for homes around Mobile and the Eastern Shore. Free quotes: kinneycleaningservices.com
 
-### 7. Tile and grout
+### 7. Tile and grout (QUEUED Dec 10, 2026 batch, planned Monday Dec 14, 2026)
 Grout that stays dirty no matter what you scrub with? Our tile and grout cleaning pulls out years of buildup. Big difference in kitchens and bathrooms. We work all over Mobile County.
 
-### 8. Shop supplies
+### 8. Shop supplies (QUEUED Dec 10, 2026 batch, planned Wednesday Dec 16, 2026)
 We put together a page with the cleaning supplies we actually use and recommend. Handy if you like to DIY between pro cleanings: kinneycleaningservices.com/shop.html
 
 ### 9. Veteran owned
