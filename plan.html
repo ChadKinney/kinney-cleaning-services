@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kinney Cleaning Services Easy Plan</title>
+<meta name="description" content="One full clean, then we keep your home at that standard all year. Quarterly maintenance visits, one low monthly payment. Veteran owned in Mobile, AL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.plan-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.plan-step{background:#fff;border:2px solid #e2e8f0;border-radius:12px;padding:18px}
+.plan-step .num{font-weight:800;color:#0369a1;font-size:1.3rem}
+.plan-step h3{margin:6px 0 6px;font-size:1.05rem}
+.plan-step p{color:#475569;font-size:.94rem;margin:0}
+table.plan-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(2,132,199,.06)}
+table.plan-table th{background:#0b2a4a;color:#fff;text-align:left;padding:12px 14px;font-size:.95rem}
+table.plan-table td{padding:12px 14px;border-bottom:1px solid #f1f5f9;font-size:.97rem}
+table.plan-table tr:last-child td{border-bottom:none}
+table.plan-table td.price{font-weight:800;color:#0369a1;white-space:nowrap}
+.plan-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:8px}
+.plan-cols h3{margin-top:0}
+.plan-cols ul{margin:0;padding-left:18px;color:#334155}
+.plan-cols li{margin-bottom:7px}
+.price-gate{background:#fff;border:2px solid #bae6fd;border-radius:14px;padding:24px;box-shadow:0 6px 24px rgba(2,132,199,.08);max-width:640px}
+.price-gate h2{margin:0 0 8px;color:var(--navy);font-size:clamp(24px,3.6vw,32px)}
+.price-gate p{color:var(--muted);margin:0 0 14px}
+.gate-input{width:100%;padding:12px 14px;border:2px solid #e2e8f0;border-radius:10px;font-size:1rem;box-sizing:border-box;font-family:inherit;margin-bottom:10px}
+.gate-input:focus{outline:none;border-color:#0ea5e9}
+.gated{display:none}
+.plan-note{background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:14px 18px;margin-top:22px;color:#0c4a6e;font-size:.95rem}
+.addon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:16px}
+.addon-card{display:block;border:2px solid #e2e8f0;border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff;transition:border-color .15s,box-shadow .15s}
+.addon-card:hover{border-color:#0ea5e9}
+.addon-card input{position:absolute;opacity:0;pointer-events:none}
+.addon-card.selected{border-color:#0ea5e9;box-shadow:0 0 0 3px rgba(14,165,233,.18)}
+.addon-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.addon-name{font-weight:700;font-size:1rem}
+.addon-price{font-weight:800;color:#0369a1;white-space:nowrap}
+.addon-detail{color:#475569;font-size:.9rem;margin-top:5px}
+.addon-mo{color:#0369a1;font-weight:700;font-size:.9rem;margin-top:5px}
+.tier-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tier-pill{padding:10px 14px;border:2px solid #e2e8f0;border-radius:10px;background:#f8fafc;font-weight:700;cursor:pointer;font-family:inherit;font-size:.93rem;color:#0f172a}
+.tier-pill.active{border-color:#0ea5e9;background:#f0f9ff;color:#0369a1}
+.plan-summary{background:#fff;border:2px solid #bae6fd;border-radius:14px;padding:20px 22px;margin-top:26px;box-shadow:0 6px 24px rgba(2,132,199,.08)}
+.plan-summary h3{margin:0 0 8px;font-size:1.15rem}
+.ps-row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #f1f5f9;font-size:.97rem}
+.ps-row.total{border-bottom:none;font-weight:800;font-size:1.12rem;padding-top:12px}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">✦</span>
+      <span class="brand-name">Kinney Cleaning Services<small>VETERAN OWNED &amp; OPERATED</small><small>PROPERTY MAINTENANCE</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#quiz">Quiz</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#areas">Areas</a>
+      <a href="plan.html">Easy Plan</a>
+      <a href="shop.html">Shop</a>
+      <a href="blog.html">Blog</a>
+      <a href="pay.html">Pay</a>
+      <a href="index.html#quote">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm btn-phone" href="tel:+12517670754">(251) 767-0754</a>
+      <a class="btn btn-primary btn-sm" href="index.html#quote">Get a Custom Quote</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <img src="images/easy-plan-logo.png" alt="Kinney Cleaning Services Easy Plan logo" style="max-width:560px;width:100%;height:auto;display:block;margin:0 auto 18px;">
+      <h2>The Kinney Cleaning Services Easy Plan</h2>
+      <p>One full clean brings your home up to standard. After that, we come back four times a year and keep it there, for one low monthly payment. No more watching the green creep back. No more scrambling to book before guests arrive.</p>
+    </div>
+
+    <div class="plan-steps">
+      <div class="plan-step">
+        <div class="num">Step 1</div>
+        <h3>The Start Clean</h3>
+        <p>A full exterior clean at the regular price: house soft wash, driveway and walkway surface cleaning, and entrance areas detailed.</p>
+      </div>
+      <div class="plan-step">
+        <div class="num">Step 2</div>
+        <h3>One Monthly Payment</h3>
+        <p>Your plan bills one low monthly payment by card on file. No invoices to chase and no surprise bills.</p>
+      </div>
+      <div class="plan-step">
+        <div class="num">Step 3</div>
+        <h3>Quarterly Visits</h3>
+        <p>We visit four times a year on a route day and handle the upkeep, with the bigger jobs rotating by season.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="priceGate">
+  <div class="wrap">
+    <div class="price-gate">
+      <h2>See Your Plan Pricing</h2>
+      <p>Plan pricing is shown to homeowners, not posted in public. Tell us where the home is and how big it is, and your pricing opens right here on this page. Your information goes only to Kinney Cleaning Services. No spam and no sharing, ever.</p>
+      <form id="gateForm">
+        <input class="gate-input" type="text" name="name" placeholder="Full name" required>
+        <input class="gate-input" type="tel" name="phone" placeholder="Phone number" required>
+        <input class="gate-input" type="email" name="email" placeholder="Email address" required>
+        <input class="gate-input" type="text" name="address" placeholder="Service address" required>
+        <select class="gate-input" name="home_size" required>
+          <option value="">Home size</option>
+          <option>Up to 1,500 sq ft</option>
+          <option>1,501 to 2,500 sq ft</option>
+          <option>2,501 to 3,500 sq ft</option>
+          <option>3,501 to 4,000 sq ft</option>
+          <option>Two story or over 4,000 sq ft</option>
+        </select>
+        <button class="btn btn-primary" type="submit" style="width:100%;">Show My Plan Pricing</button>
+      </form>
+      <p id="gateMsg" style="margin:12px 0 0;color:#0369a1;font-weight:600;"></p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt gated" id="pricingSection">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Plan Pricing</h2>
+      <p>Priced by home size for one story homes. Two story homes and homes over 4,000 sq ft are quoted individually using the same math. Monthly prices shown are member prices: plan members are returning customers, so the 25 percent returning customer discount is already applied. The monthly fee is simply the year of services prepaid in monthly installments instead of one lump sum.</p>
+    </div>
+    <table class="plan-table">
+      <tr><th>Home Size</th><th>Start Clean</th><th>Plan Per Month</th><th>Plan Per Year</th></tr>
+      <tr><td>Up to 1,500 sq ft</td><td class="price">$549</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$60</s> $45</td><td>$540</td></tr>
+      <tr><td>1,501 to 2,500 sq ft</td><td class="price">$799</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$80</s> $60</td><td>$720</td></tr>
+      <tr><td>2,501 to 3,500 sq ft</td><td class="price">$949</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$100</s> $75</td><td>$900</td></tr>
+      <tr><td>3,501 to 4,000 sq ft</td><td class="price">$1,149</td><td class="price"><s style="color:#94a3b8;font-weight:600;">$120</s> $90</td><td>$1,080</td></tr>
+    </table>
+    <div class="plan-note">Why are there two monthly prices? The crossed out price is the regular monthly price, what these services cost bought one at a time. Plan members are returning customers, so your 25 percent returning customer discount comes off automatically. The member price beside it is the only price you pay. The regular price is shown so you can see exactly what the plan saves you every month.</div>
+    <div class="plan-note">Roof soft wash can be added to your Start Clean at the regular $549. Plan members also get the 25 percent returning customer discount on add on services, priority scheduling, and pricing locked for the full agreement year.</div>
+    <div style="margin-top:20px;">
+      <a class="btn btn-primary" href="#addons">Add On Services</a>
+    </div>
+
+    <div class="section-head" style="margin-top:44px;">
+      <h2>Less Than the Cost of One Clean a Year</h2>
+      <p>Here is the part that surprises people. A year on the plan costs less than the one yearly clean you were already paying for. Plan visits run cheaper because members commit to the year and their homes never get far behind, so the work stays light. The Start Clean is the one full price job, because it does the heavy lifting of bringing the home back to standard.</p>
+      <p>One clean a year means your home is truly clean for about one season out of four. Mobile weather works fast. Spring pollen coats everything. Summer humidity grows algae and mold on siding. Fall fills the gutters. By the time the next yearly clean comes around, the house has spent most of the year dirty.</p>
+      <p>What sits on a house also does damage while it sits. Algae and mold grow into siding and shingles. Full gutters pour rainwater onto fascia boards and down to the foundation. Dirt ground into concrete sets deeper every month, and the longer it sits, the harder and more expensive it is to remove.</p>
+      <p>The plan is not the same clean sold twice. It is a full year of upkeep: four maintenance visits plus the seasonal jobs, so nothing ever gets ahead of you. It also protects the money you already spent. Your Start Clean lasts because we maintain it, instead of you paying full price to rescue the house again every year.</p>
+      <p>Here is the year broken down, season by season:</p>
+    </div>
+    <table class="plan-table">
+      <tr><th>Season</th><th>On the Plan</th><th>One Clean a Year</th></tr>
+      <tr><td>Spring</td><td>Pollen rinse soft wash, so the yellow film never sets in</td><td>Your one clean happens, then pollen coats the house again within weeks</td></tr>
+      <tr><td>Summer</td><td>Exterior windows washed, algae spot treated before it spreads</td><td>Algae and mold grow on the siding all summer, untouched</td></tr>
+      <tr><td>Fall</td><td>Full gutter cleanout included before the holidays</td><td>Gutters fill with leaves; most owners end up paying $179 for a cleanout anyway, or risk overflow damage</td></tr>
+      <tr><td>Winter</td><td>Patio and driveway refresh, entrance and stoop kept up</td><td>Grime sets into the concrete for months, deeper and harder to remove</td></tr>
+    </table>
+    <div class="plan-note">Each quarterly visit on the plan works out to $180, and every visit carries a seasonal job with it. A single gutter cleanout by itself is $179.</div>
+    <div class="plan-note">No gutters? No deck or patio? You never pay for work your home does not have. At your Start Clean walkthrough we build your seasonal list around your home, and any job that does not apply swaps for equal value work: an extra window wash, a shed or outbuilding wash, a second driveway treatment, or a pool deck cleaning.</div>
+    <div class="section-head" style="margin-top:34px;">
+      <p>And here is the plain math on a mid size home, doing it the old way, one clean at a time:</p>
+    </div>
+    <table class="plan-table">
+      <tr><th>The Old Way</th><th>Cost</th></tr>
+      <tr><td>A full clean again next year</td><td class="price">$799</td></tr>
+      <tr><td>One gutter cleanout</td><td class="price">$179</td></tr>
+      <tr><td>Total, and the house still spends most of the year sliding back between cleans</td><td class="price">$978</td></tr>
+    </table>
+    <div class="plan-note">On the plan, the same home pays $720 for the year, less than the single yearly clean alone, and gets four maintenance visits, the pollen rinse, the exterior window wash, the full gutter cleanout, and the patio and driveway refresh, with the home held at standard all year instead of only right after a clean. That works out to about two dollars a day.</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What Every Visit Covers</h2>
+      <p>Every quarterly visit runs the same full checklist, and one bigger seasonal job rotates in each time.</p>
+    </div>
+    <div class="plan-cols">
+      <div>
+        <h3>Every Visit</h3>
+        <ul>
+          <li>Perimeter walk of the whole property</li>
+          <li>Entrance glass and front door area cleaned</li>
+          <li>Front stoop and porch swept and spot washed</li>
+          <li>Cobwebs and bug nests removed from eaves and corners</li>
+          <li>Gutters checked and loose debris cleared at the edges</li>
+          <li>Driveway and walkway spot treatment where stains start</li>
+          <li>Photo note sent to you after the visit</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Rotating Seasonal Work</h3>
+        <ul>
+          <li>Spring: pollen rinse soft wash of the siding</li>
+          <li>Summer: exterior window wash</li>
+          <li>Fall: full gutter cleanout before the holidays</li>
+          <li>Winter: patio and driveway refresh wash</li>
+        </ul>
+        <h3 style="margin-top:22px;">Plan Terms</h3>
+        <ul>
+          <li>12 month agreement, then month to month</li>
+          <li>One pause of up to 2 months per year</li>
+          <li>One free touch up visit per year for a special event</li>
+          <li>Maintenance only; heavy buildup or storm damage is quoted separately</li>
+          <li>Add on work is scheduled once its monthly payments have covered its cost, or right away when paid in full</li>
+          <li>If the plan ends early, add on work and seasonal work already done are settled at the regular one time price, minus what you have paid toward them</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:30px;">
+      <a class="btn btn-primary" href="index.html#quote">Ask About the Plan</a>
+      <a class="btn btn-ghost" href="tel:+12517670754">Call (251) 767-0754</a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt gated" id="addons">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Add On Services</h2>
+      <p>Want more covered? Add any of these services to your plan and the price folds into your monthly payment, spread across the year. No big bill all at once. Every add on carries the same 25 percent returning customer discount, already applied in the prices shown. Each add on is one service during your plan year, not a quarterly service. The monthly amount is simply that one service split into monthly payments. Pick your home size, tap the add ons you want, and watch your monthly plan update.</p>
+    </div>
+
+    <h3 style="margin-bottom:2px;">Your Home Size</h3>
+    <div class="tier-pills" id="tierPills">
+      <button type="button" class="tier-pill" data-monthly="45" data-start="549">Up to 1,500 sq ft</button>
+      <button type="button" class="tier-pill active" data-monthly="60" data-start="799">1,501 to 2,500 sq ft</button>
+      <button type="button" class="tier-pill" data-monthly="75" data-start="949">2,501 to 3,500 sq ft</button>
+      <button type="button" class="tier-pill" data-monthly="90" data-start="1149">3,501 to 4,000 sq ft</button>
+    </div>
+
+    <div class="addon-grid" id="addonGrid">
+      <label class="addon-card">
+        <input type="checkbox" class="addon-check" data-name="Roof Soft Wash" data-price="412">
+        <span class="addon-top"><span class="addon-name">Roof Soft Wash</span><span class="addon-price"><s style="color:#94a3b8;font-weight:600;">$549</s> $412</span></span>
+        <span class="addon-detail" style="display:block;">Kills the black streaks and algae on shingles. Added to your Start Clean.</span>
+        <span class="addon-mo" style="display:block;">One time service, split into +$34 a month payments</span>
+      </label>
+      <label class="addon-card">
+        <input type="checkbox" class="addon-check" data-name="Gutter Cleanout at Start Clean" data-price="134">
+        <span class="addon-top"><span class="addon-name">Gutter Cleanout</span><span class="addon-price"><s style="color:#94a3b8;font-weight:600;">$179</s> $134</span></span>
+        <span class="addon-detail" style="display:block;">Full cleanout and downspout flush added to your Start Clean, instead of waiting for the fall visit.</span>
+        <span class="addon-mo" style="display:block;">One time service, split into +$11 a month payments</span>
+      </label>
+      <label class="addon-card">
+        <input type="checkbox" class="addon-check" data-name="Window Cleaning, up to 10 windows" data-price="97">
+        <span class="addon-top"><span class="addon-name">Window Cleaning, up to 10</span><span class="addon-price"><s style="color:#94a3b8;font-weight:600;">$129</s> $97</span></span>
+        <span class="addon-detail" style="display:block;">One story, inside and out. An extra full window cleaning beyond the summer plan visit.</span>
+        <span class="addon-mo" style="display:block;">One time service, split into +$8 a month payments</span>
+      </label>
+      <label class="addon-card">
+        <input type="checkbox" class="addon-check" data-name="Window Cleaning, 11 to 20 windows" data-price="149">
+        <span class="addon-top"><span class="addon-name">Window Cleaning, 11 to 20</span><span class="addon-price"><s style="color:#94a3b8;font-weight:600;">$199</s> $149</span></span>
+        <span class="addon-detail" style="display:block;">One story, inside and out, for larger homes.</span>
+        <span class="addon-mo" style="display:block;">One time service, split into +$12 a month payments</span>
+      </label>
+      <label class="addon-card">
+        <input type="checkbox" class="addon-check" data-name="Tile and Grout Cleaning, 1 room" data-price="112">
+        <span class="addon-top"><span class="addon-name">Tile and Grout, 1 Room</span><span class="addon-price"><s style="color:#94a3b8;font-weight:600;">$149</s> $112</span></span>
+        <span class="addon-detail" style="display:block;">Deep machine cleaning for one tiled room, up to 200 sq ft.</span>
+        <span class="addon-mo" style="display:block;">One time service, split into +$9 a month payments</span>
+      </label>
+      <label class="addon-card">
+        <input type="checkbox" class="addon-check" data-name="Extra Driveway Treatment" data-price="112">
+        <span class="addon-top"><span class="addon-name">Extra Driveway Treatment</span><span class="addon-price"><s style="color:#94a3b8;font-weight:600;">$149</s> $112</span></span>
+        <span class="addon-detail" style="display:block;">A second full surface cleaning for a one car driveway, up to 400 sq ft, any time of year.</span>
+        <span class="addon-mo" style="display:block;">One time service, split into +$9 a month payments</span>
+      </label>
+    </div>
+
+    <div class="plan-summary">
+      <h3>Your Monthly Plan</h3>
+      <div class="ps-row"><span>Start Clean, paid once at signup</span><strong id="psStart">$799</strong></div>
+      <div class="ps-row"><span>Base plan</span><strong id="psBase">$60 a month</strong></div>
+      <div id="psAddons"></div>
+      <div class="ps-row total"><span>Your monthly payment</span><span id="psTotal">$60 a month</span></div>
+      <p style="color:#64748b;font-size:.9rem;margin:10px 0 0;">Add on prices shown already include the 25 percent returning customer discount. Each add on is one service during the plan year, paid in monthly installments, not a quarterly service. Add ons drop off at the end of the agreement year unless you renew them.</p>
+      <div style="margin-top:16px;">
+        <a class="btn btn-primary" href="index.html#quote">Add These to My Plan</a>
+        <a class="btn btn-ghost" href="agreement.html">Read the Plan Agreement</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var base = 60, start = 799;
+  var pills = document.querySelectorAll('.tier-pill');
+  var checks = document.querySelectorAll('.addon-check');
+  function money(n){ return '$' + n.toLocaleString('en-US'); }
+  function render(){
+    var addonsTotal = 0, rows = '';
+    checks.forEach(function(c){
+      var card = c.closest('.addon-card');
+      if(c.checked){
+        var mo = Math.round(parseInt(c.dataset.price,10)/12);
+        addonsTotal += mo;
+        rows += '<div class="ps-row"><span>' + c.dataset.name + '</span><strong>+' + money(mo) + ' a month</strong></div>';
+        card.classList.add('selected');
+      } else { card.classList.remove('selected'); }
+    });
+    document.getElementById('psStart').textContent = money(start);
+    document.getElementById('psBase').textContent = money(base) + ' a month';
+    document.getElementById('psAddons').innerHTML = rows;
+    document.getElementById('psTotal').textContent = money(base + addonsTotal) + ' a month';
+  }
+  pills.forEach(function(p){
+    p.addEventListener('click', function(){
+      pills.forEach(function(x){ x.classList.remove('active'); });
+      p.classList.add('active');
+      base = parseInt(p.dataset.monthly,10);
+      start = parseInt(p.dataset.start,10);
+      render();
+    });
+  });
+  checks.forEach(function(c){ c.addEventListener('change', render); });
+  render();
+})();
+</script>
+
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What You Get Over the Year</h2>
+      <p>One clean a year leaves your home truly clean for about one season. The Easy Plan holds it at standard all year, and the benefits stack up the longer you stay on it.</p>
+    </div>
+    <div class="plan-cols">
+      <div>
+        <h3>Your Home, Always Ready</h3>
+        <ul>
+          <li>Pollen rinsed off in spring before the yellow film sets in</li>
+          <li>Algae and mold spot treated in summer before they spread</li>
+          <li>Gutters cleaned out in fall before the holiday rains</li>
+          <li>Patio and driveway refreshed in winter, entrance kept up</li>
+          <li>Photo note after every visit, so you see the work</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What It Saves You</h3>
+        <ul>
+          <li>Less than the cost of one full clean a year, spread monthly</li>
+          <li>25 percent returning customer discount on every add on</li>
+          <li>Your monthly price locked for the full agreement year</li>
+          <li>Priority scheduling ahead of one time bookings</li>
+          <li>One free touch up visit a year before a special event</li>
+          <li>No booking scramble before guests, holidays, or Mardi Gras</li>
+        </ul>
+      </div>
+    </div>
+    <div class="plan-note">Over the long run, a home that never gets far behind costs less to keep clean. Stains never set deep into concrete, algae never gets a foothold on siding, and gutters never overflow onto fascia and flower beds. Small upkeep on schedule beats big rescue cleans later.</div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Pause or Cancel, No Headaches</h2>
+      <p>Life changes. The Easy Plan bends with it, and the rules are written plainly in the agreement before you ever sign up.</p>
+    </div>
+    <div class="plan-cols">
+      <div>
+        <h3>Pausing the Plan</h3>
+        <ul>
+          <li>Pause once per agreement year, for up to 2 months</li>
+          <li>Call, text, or reply to a plan email at least 7 days ahead</li>
+          <li>Billing pauses while you are away, then restarts on the date we confirm with you</li>
+          <li>Your agreement year extends by the paused time, so you never pay for visits you did not get</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cancelling the Plan</h3>
+        <ul>
+          <li>Cancel anytime by email, text, phone during business hours, or the cancel link in any plan email</li>
+          <li>We confirm every cancellation in writing</li>
+          <li>Sign up at your home and you get 3 business days to change your mind for a full refund</li>
+          <li>Work already done settles fairly, with every dollar you paid credited toward it</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:20px;">
+      <a class="btn btn-primary" href="agreement.html">Read the Easy Plan Agreement</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Kinney Cleaning Services</h4>
+        <p>Veteran owned &amp; operated since July 4, 2019.<br>3385 Sunchase Ct, Mobile, AL 36695</p>
+        <a href="https://nextdoor.com/pages/kinney-cleaning-services-mobile-al/" target="_blank" rel="noopener"><img class="fave-badge" src="images/nextdoor-fave-2025.png" alt="Nextdoor Neighborhood Fave 2025 Winner" width="130" height="130"></a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <a href="tel:+12517670754">(251) 767-0754</a>
+        <a href="mailto:kinneycleaningservices@gmail.com">kinneycleaningservices@gmail.com</a>
+        <a href="https://m.facebook.com/kinneycleaningservice/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://nextdoor.com/pages/kinney-cleaning-services-mobile-al/" target="_blank" rel="noopener">Nextdoor</a>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html#services" style="display:block;margin-bottom:8px;">Services</a>
+        <a href="index.html#reviews" style="display:block;margin-bottom:8px;">Reviews</a>
+        <a href="shop.html" style="display:block;margin-bottom:8px;">Shop Products</a>
+        <a href="blog.html" style="display:block;margin-bottom:8px;">Blog</a>
+        <a href="index.html#quote" style="display:block;margin-bottom:8px;">Get a Custom Quote</a>
+        <a href="vendors.html" style="display:block;">Vendor Inquiries</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kinney Cleaning Services. All rights reserved.</span>
+      <span>Veteran Owned &amp; Operated ★ Mobile, AL</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var form = document.getElementById('gateForm');
+  if(!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('gateMsg');
+    msg.textContent = 'One moment, opening your pricing...';
+    var data = new FormData(form);
+    data.append('_subject', 'Plan Pricing Request from kinneycleaningservices.com');
+    fetch('https://formspree.io/f/xnpnylqz', { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+    .then(function(){ unlock(); })
+    .catch(function(){ unlock(); });
+    function unlock(){
+      document.getElementById('priceGate').style.display = 'none';
+      document.querySelectorAll('.gated').forEach(function(el){ el.style.display = 'block'; });
+      document.getElementById('pricingSection').scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+})();
+</script>
+</body>
+</html>
