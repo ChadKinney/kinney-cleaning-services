@@ -44,7 +44,7 @@ Clean windows change how your whole home feels, inside and out. We do both sides
 ### 7. Tile and grout (QUEUED Dec 10, 2026 batch, planned Monday Dec 14, 2026)
 Grout that stays dirty no matter what you scrub with? Our tile and grout cleaning pulls out years of buildup. Big difference in kitchens and bathrooms. We work all over Mobile County.
 
-### 8. Shop supplies (QUEUED Dec 10, 2026 batch, planned Wednesday Dec 16, 2026)
+### 8. Shop supplies (PUSHED to a later week Dec 10, 2026, Easy Plan took the Wednesday Dec 16 slot)
 We put together a page with the cleaning supplies we actually use and recommend. Handy if you like to DIY between pro cleanings: kinneycleaningservices.com/shop.html
 
 ### 9. Veteran owned
@@ -52,3 +52,12 @@ Kinney Cleaning Services is veteran owned and operated right here in Mobile, AL.
 
 ### 10. Pet lawn care
 Dog owners: our pet lawn care service keeps your yard clean and fresh between mowings. Weekly or one time visits around Mobile. Message us for pricing.
+
+### 11. Easy Plan (APPROVED by Chad Dec 10, 2026, planned Wednesday Dec 16, 2026, graphic images/fb-ads/easy-plan/easy-plan-announce.jpg)
+Hi neighbors, Chad with Kinney Cleaning Services here. A lot of folks tell me the same thing. The house looks great right after a cleaning, then pollen, algae, and gutter leaves slowly take it back, and a year later it needs the whole job done again at full price.
+
+So I built something to fix that. It is called the Easy Plan. We start with one full Start Clean of your home exterior. After that we come back every three months to keep it at standard, with the seasonal work rotated through the year, a spring pollen rinse, summer windows, fall gutter cleanout, and a winter driveway and patio refresh. You pay one easy monthly payment instead of one big bill, your price is locked for the year, and you can pause once a year if life gets busy.
+
+No more scrambling to get the house ready before guests, holidays, or Mardi Gras. It just stays ready.
+
+Veteran owned and operated right here in Mobile. If you would like to see how it works and what your pricing looks like, message me here or take a look at kinneycleaningservices.com/plan.html
