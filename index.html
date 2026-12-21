@@ -77,6 +77,7 @@
     <div class="hero-actions">
       <a class="btn btn-primary" href="#quote">Get a Custom Quote</a>
       <a class="btn btn-light" href="tel:+12517670754">Call (251) 767-0754</a>
+      <a class="btn" href="sms:+12517670754?&body=Hi%20Chad%2C%20I%20need%20an%20estimate.%20Service%3A%20%0AAddress%3A%20%0AWhat%20needs%20cleaning%3A%20" style="background:#f59e0b;border:2px solid #f59e0b;color:#111;">Text Chad for an Estimate</a>
       <a class="btn" href="shop.html" style="background:transparent;border:2px solid #fff;color:#fff;">Shop Cleaning Products</a>
       <a class="btn" href="plan.html" style="background:#16a34a;border:2px solid #16a34a;color:#fff;">See the Easy Plan</a>
     </div>
@@ -93,6 +94,40 @@
     <span class="tbadge"><span class="tbadge-icon">✓</span> Free Estimates</span>
   </div>
 </div>
+
+
+<section class="section" id="slider" style="padding-top:28px;padding-bottom:28px;">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Drag the line</p>
+      <h2>See the Difference One Visit Makes</h2>
+      <p>Real driveway in Mobile. Slide to compare before and after.</p>
+    </div>
+    <div class="ba-slider" id="baSlider" aria-label="Before and after driveway slider">
+      <img class="ba-after" src="images/transformations/slider-driveway-after.jpg" alt="Driveway after pressure washing">
+      <div class="ba-before-wrap" id="baBeforeWrap"><img class="ba-before" src="images/transformations/slider-driveway-before.jpg" alt="Driveway before pressure washing"></div>
+      <span class="ba-label ba-label-before">BEFORE</span><span class="ba-label ba-label-after">AFTER</span>
+      <div class="ba-handle" id="baHandle"><span>&#8596;</span></div>
+      <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Reveal before and after">
+    </div>
+    <p style="text-align:center;margin-top:16px;"><a class="btn btn-primary" href="sms:+12517670754?&body=Hi%20Chad%2C%20I%20need%20an%20estimate.%20Service%3A%20%0AAddress%3A%20%0AWhat%20needs%20cleaning%3A%20">Text Chad Photos for a Fast Quote</a></p>
+  </div>
+</section>
+<style>
+.ba-slider{position:relative;max-width:900px;margin:0 auto;border-radius:16px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.18);aspect-ratio:1080/640;background:#ddd}
+.ba-slider img{width:100%;height:100%;object-fit:cover;display:block}
+.ba-before-wrap{position:absolute;inset:0;width:50%;overflow:hidden}
+.ba-before-wrap img{width:900px;max-width:none;height:100%}
+@media(max-width:900px){.ba-before-wrap img{width:100vw}}
+.ba-label{position:absolute;top:14px;background:#0a2346;color:#fff;font-weight:700;padding:6px 12px;border-radius:8px;letter-spacing:.06em}
+.ba-label-before{left:14px}.ba-label-after{right:14px}
+.ba-handle{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;transform:translateX(-50%);pointer-events:none;box-shadow:0 0 12px rgba(0,0,0,.4)}
+.ba-handle span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#0a2346;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+</style>
+<script>
+(function(){var r=document.getElementById('baRange'),w=document.getElementById('baBeforeWrap'),h=document.getElementById('baHandle'),box=document.getElementById('baSlider');if(!r)return;function set(v){w.style.width=v+'%';h.style.left=v+'%';var img=w.querySelector('img');img.style.width=box.clientWidth+'px';}r.addEventListener('input',function(){set(r.value)});window.addEventListener('resize',function(){set(r.value)});set(50);})();
+</script>
 
 <section class="section wx-section">
   <div class="wrap">
