@@ -30,7 +30,7 @@ a { color: var(--blue); }
 
 /* ---------- header ---------- */
 .site-header {
-  position: sticky; top: 0; z-index: 50;
+  position: sticky; top: 0; z-index: 10001;
   background: rgba(255,255,255,0.96);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
@@ -55,11 +55,12 @@ a { color: var(--blue); }
 @media (min-width: 900px) { .main-nav { display: flex; } }
 .menu-btn { display: none; background: var(--navy); color: #fff; border: none; border-radius: 10px; width: 44px; height: 44px; font-size: 22px; line-height: 1; cursor: pointer; margin-left: auto; }
 @media (max-width: 899px) {
-  .menu-btn { display: block; }
-  .main-nav.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #fff; padding: 14px 22px 18px; gap: 14px; box-shadow: 0 14px 28px rgba(11,42,74,.16); z-index: 60; }
-  .main-nav.open a { font-size: 17px; padding: 4px 0; }
+  .menu-btn { display: block; flex: 0 0 44px; position: relative; z-index: 10002; touch-action: manipulation; }
+  .header-cta { display: none; }
+  .main-nav.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #fff; padding: 10px 22px 18px; gap: 2px; box-shadow: 0 14px 28px rgba(11,42,74,.16); z-index: 10002; max-height: calc(100dvh - 76px); overflow-y: auto; pointer-events: auto; }
+  .main-nav.open a { display: block; font-size: 17px; padding: 12px 4px; min-height: 48px; pointer-events: auto; touch-action: manipulation; -webkit-tap-highlight-color: rgba(27,127,224,.18); }
 }
-.site-header { position: relative; }
+/* header stays sticky above chat assistant so mobile menu taps are never covered */
 
 /* ---------- buttons ---------- */
 .btn {
