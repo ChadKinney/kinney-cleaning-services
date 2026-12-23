@@ -979,7 +979,7 @@
       fetch("https://formspree.io/f/xnpnylqz", {method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded","Accept":"application/json"}, body: body.toString()})
         .then(function(res){
           if(!res.ok){ throw new Error("submit failed"); }
-          try { localStorage.setItem("kcs_lead_ok", "1"); } catch(e2){}
+          try { sessionStorage.setItem("kcs_lead_ok", "1"); } catch(e2){}
           quizStarted = true; step = 0; picked = {}; render();
         })
         .catch(function(){
